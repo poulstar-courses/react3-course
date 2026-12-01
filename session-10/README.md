@@ -1,0 +1,3 @@
+- Implement Auth Page
+- Auth.tsx
+- types/index.ts

@@ -1,0 +1,2 @@
+- Implement Shop page
+- category and pagination
