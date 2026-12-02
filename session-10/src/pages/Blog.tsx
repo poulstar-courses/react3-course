@@ -41,9 +41,9 @@ export default function Blog() {
             <Spinner size={50} />
           </div>
         )}
+        {error && <p>{error}.</p>}
         {blogs.length > 0 && (
           <div className="grid grid-cols-2 items-center gap-20 my-20">
-            {error && <p>{error}.</p>}
             {blogs.map((blog) => (
               <BlogItem {...blog} key={blog.id} />
             ))}
