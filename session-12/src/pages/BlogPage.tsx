@@ -16,7 +16,7 @@ export default function BlogPage() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    async function getPosts() {
+    async function getPost() {
       try {
         setLoading(true);
         const res = await fetch(`https://dummyjson.com/posts/${params.id}`);
@@ -33,7 +33,7 @@ export default function BlogPage() {
         setLoading(false);
       }
     }
-    getPosts();
+    getPost();
   }, [params.id]);
 
   if (loading)
