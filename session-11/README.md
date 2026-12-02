@@ -1,3 +1,3 @@
 - Implement Card Page
-- Card.tsx
-- CardItem.tsx
+- Cart.tsx
+- CartItem.tsx
