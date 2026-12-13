@@ -1,0 +1,4 @@
+- Implement Product page
+- files: ProductPage.tsx
+- updates: route on App.tsx, Product.tsx add Link
+- npm i react-simple-star-rating
